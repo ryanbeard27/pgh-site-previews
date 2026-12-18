@@ -95,6 +95,19 @@ footer a{color:#fff}
  .nav .btn-sm{display:none}
 }
 
+/* mobile overflow fix */
+.hero-grid>*,.two>*,.grid>*,.contact-card,.hero-card,.contact-card dl>*{min-width:0}
+.contact-card dd,.contact-card dd a,.hero-card li b,.hero-card li b a,footer a{overflow-wrap:anywhere}
+.hero-card li b{min-width:0}
+.brand>span:last-child{min-width:0}
+@media (max-width:560px){
+ .contact-card dl{grid-template-columns:minmax(0,1fr);gap:.1rem}
+ .contact-card dd{margin-bottom:.6rem}
+ .contact-card dd:last-child{margin-bottom:0}
+ .hero-card li{flex-wrap:wrap;gap:.15rem 1rem}
+ .hero-card li b{text-align:left}
+}
+
 </style>
 </head>
 <body>
