@@ -1,173 +1,160 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Redesign Preview · Sembower Mikesell, Inc.</title>
-<meta name="description" content="Unofficial redesign concept preview for Sembower Mikesell, Inc., built by Ryan Beard (Pittsburgh, PA).">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e8702a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E<path d='M12 3c1 3 4 4.5 4 8.5A4 4 0 0 1 8 12c0-1.5.6-2.6 1.5-3.5C9.6 10 10 11 11 11c.5-2.5-.5-5 1-8z'/><path d='M6 14a6 6 0 0 0 12 0'/>%3C/svg%3E">
+<meta name="robots" content="noindex, nofollow">
+<title>Sembower Mikesell, Inc. | Plumbing, Heating &amp; Air Conditioning in Pittsburgh</title>
+<meta name="description" content="Redesign preview for Sembower Mikesell, Inc., 1711 Douglass Drive, Pittsburgh, PA 15221. Call 412-241-0195.">
 <style>
-:root{--body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--display:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--ink:#1f2a37;--bg:#f7f8fa;--surface:#ffffff;--line:#e2e6ec;--muted:#52606f;--accent:#e8702a;--accent-ink:#ffffff;--accent-2:#2f6fb2;--head-bg:rgba(255,255,255,.97);--head-ink:#1f2a37;--head-line:#e2e6ec;--hero-bg:linear-gradient(135deg,#2b3a4a 0%,#34495e 55%,#3d5872 100%);--hero-ink:#ffffff;--hero-pattern:radial-gradient(circle at 88% 15%,rgba(232,112,42,.35),transparent 34%),radial-gradient(circle at 5% 95%,rgba(74,144,217,.35),transparent 40%);--eyebrow:#f3a46f;--ghost-line:rgba(255,255,255,.45);--card-on-hero:rgba(255,255,255,.07);--card-on-hero-line:rgba(255,255,255,.16);--trust-bg:#ffffff;--trust-ink:#1f2a37;--ico-bg:#eaf2fb;--ico-ink:#2f6fb2;--about-bg:#2b3a4a;--about-ink:#ffffff;--about-muted:#d0d8e1;--about-line:rgba(255,255,255,.16);--about-accent:#f3a46f;--person-bg:rgba(255,255,255,.05);--contact-bg:#2b3a4a;--contact-ink:#ffffff;--contact-accent:#f3a46f;--foot-bg:#1f2b38;--foot-ink:#d0d8e1}
+:root{--primary:#7c2d12;--primary2:#c2410c;--accent:#fb923c;--accent2:#fdba74;--accent-dark:#c2410c;--accent-ink:#3b1506;--soft:#fff1e8;--ink:#111827}
 
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
-img,svg{max-width:100%}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-.preview-bar{background:#111827;color:#e5e7eb;font-size:13.5px;line-height:1.45;padding:9px 0;text-align:center;border-bottom:3px solid var(--accent)}
-.preview-bar strong{color:#fff}
-.preview-bar .tag{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:999px;margin-right:8px;vertical-align:1px}
-.site-head{position:sticky;top:0;z-index:20;background:var(--head-bg);color:var(--head-ink);border-bottom:1px solid var(--head-line);backdrop-filter:saturate(1.2)}
-.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.01em}
-.brand .mark{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);flex:none}
-.brand .mark svg{width:24px;height:24px}
-.brand small{display:block;font-family:var(--body);font-weight:500;font-size:12.5px;opacity:.75;letter-spacing:.02em}
-.nav{display:none;gap:26px;font-weight:600;font-size:15px}
-.nav a{text-decoration:none;opacity:.85}
-.nav a:hover{opacity:1}
-.head-call{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:999px;font-size:15px;white-space:nowrap}
-.head-call svg{width:17px;height:17px}
-.hero{background:var(--hero-bg);color:var(--hero-ink);position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;background:var(--hero-pattern);pointer-events:none}
-.hero .wrap{position:relative;z-index:1;display:grid;gap:36px;padding:56px 0 64px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--eyebrow);margin:0 0 16px}
-.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
-h1{font-family:var(--display);font-size:clamp(34px,6.2vw,60px);line-height:1.05;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}
-.lead{font-size:clamp(17px,2vw,20px);opacity:.9;margin:0 0 28px;max-width:36em}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:12px;font-size:17px;border:2px solid transparent;transition:transform .15s ease}
+img,svg{max-width:100%}
+.wrap{width:min(1120px,92%);margin:0 auto}
+.preview-bar{background:#111827;color:#f9fafb;font-size:.85rem;text-align:center;padding:.55rem 1rem;letter-spacing:.01em}
+.preview-bar b{color:var(--accent2)}
+header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid #e5e7eb}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;font-weight:800;font-size:1.1rem;letter-spacing:-.01em}
+.brand .logo{width:40px;height:40px;border-radius:10px;background:var(--primary);display:grid;place-items:center;flex:none}
+.brand small{display:block;font-weight:500;font-size:.75rem;color:#6b7280;letter-spacing:.02em}
+.nav nav{display:flex;gap:1.4rem;align-items:center}
+.nav nav a{text-decoration:none;font-weight:600;font-size:.95rem;color:#374151}
+.nav nav a:hover{color:var(--primary)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.8rem 1.25rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-1px)}
-.btn svg{width:20px;height:20px}
 .btn-primary{background:var(--accent);color:var(--accent-ink)}
-.btn-ghost{border-color:var(--ghost-line);color:var(--hero-ink)}
-.hero-card{background:var(--card-on-hero);border:1px solid var(--card-on-hero-line);border-radius:18px;padding:24px;backdrop-filter:blur(4px)}
-.hero-card h2{font-family:var(--display);font-size:15px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 14px;opacity:.85}
-.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.facts li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
-.facts svg{width:22px;height:22px;flex:none;color:var(--accent);margin-top:2px}
-.trust{background:var(--trust-bg);color:var(--trust-ink);border-bottom:1px solid var(--line)}
-.trust .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 20px;padding:20px 0}
-.trust div{display:flex;gap:10px;align-items:center;font-weight:600;font-size:15px}
-.trust svg{width:22px;height:22px;color:var(--accent-2);flex:none}
-section.block{padding:72px 0}
-.sec-head{max-width:640px;margin-bottom:36px}
-.kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2);margin:0 0 10px}
-h2.sec{font-family:var(--display);font-size:clamp(28px,4vw,40px);line-height:1.12;letter-spacing:-.02em;margin:0 0 12px;font-weight:800}
-.sec-head p{margin:0;color:var(--muted);font-size:18px}
-.grid{display:grid;gap:18px;grid-template-columns:1fr}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px 24px;position:relative;transition:box-shadow .2s,transform .2s}
-.card:hover{box-shadow:0 14px 30px -18px rgba(0,0,0,.35);transform:translateY(-2px)}
-.card .ico{width:50px;height:50px;border-radius:12px;display:grid;place-items:center;background:var(--ico-bg);color:var(--ico-ink);margin-bottom:16px}
-.card .ico svg{width:26px;height:26px}
-.card h3{font-family:var(--display);margin:0 0 8px;font-size:20px;letter-spacing:-.01em}
-.card p{margin:0;color:var(--muted);font-size:16px}
-.about{background:var(--about-bg);color:var(--about-ink)}
-.about-grid{display:grid;gap:36px}
-.about p{font-size:18px}
-.about .muted{color:var(--about-muted)}
-.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:26px}
-.stat{border:1px solid var(--about-line);border-radius:14px;padding:18px}
-.stat b{display:block;font-family:var(--display);font-size:30px;line-height:1.1;color:var(--about-accent)}
-.stat span{font-size:14.5px;color:var(--about-muted)}
-.people{display:grid;gap:14px}
-.person{background:var(--person-bg);border:1px solid var(--about-line);border-radius:14px;padding:20px}
-.person h3{margin:0;font-family:var(--display);font-size:19px}
-.person .role{font-size:14px;font-weight:700;color:var(--about-accent);margin:2px 0 8px}
-.person p{margin:0;font-size:15.5px;color:var(--about-muted)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
-.contact-grid{display:grid;gap:22px}
-.contact-card{background:var(--contact-bg);color:var(--contact-ink);border-radius:20px;padding:30px 26px}
-.contact-card h3{font-family:var(--display);margin:0 0 18px;font-size:24px}
-.info{list-style:none;margin:0;padding:0;display:grid;gap:16px}
-.info li{display:flex;gap:14px;align-items:flex-start}
-.info svg{width:22px;height:22px;flex:none;margin-top:3px;color:var(--contact-accent)}
-.info .lbl{display:block;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;font-weight:700}
-.info a{font-weight:700;text-decoration:none}
-.info a:hover{text-decoration:underline}
-.side-card{border:1px solid var(--line);border-radius:20px;padding:30px 26px;background:var(--surface)}
-.side-card h3{font-family:var(--display);margin:0 0 12px;font-size:22px}
-.side-card ul{margin:0 0 22px;padding-left:20px;color:var(--muted)}
-footer{background:var(--foot-bg);color:var(--foot-ink);padding:34px 0 110px;font-size:14.5px}
-footer .wrap{display:grid;gap:10px}
-footer .note{opacity:.8;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;margin-top:6px}
-.mobile-call{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:800;font-size:18px;padding:16px;border-radius:14px;box-shadow:0 12px 30px -8px rgba(0,0,0,.45)}
-.mobile-call svg{width:22px;height:22px}
-@media (max-width:719px){
- .brand{font-size:17px}
- .brand small{display:none}
- .head-call{padding:10px 13px;font-size:14px}
- .site-head .wrap{min-height:60px}
-}
-@media (max-width:380px){ .head-call span{display:none} }
-@media (min-width:720px){
+.btn-outline{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-sm{padding:.55rem .95rem;font-size:.9rem}
+.hero{background:linear-gradient(135deg,var(--primary) 0%,var(--primary2) 100%);color:#fff;padding:4.5rem 0 4rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.06)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem}
+h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.1;margin:0 0 1rem;letter-spacing:-.02em}
+.hero p.lead{font-size:1.15rem;opacity:.93;margin:0 0 1.6rem;max-width:36em}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-card{background:#fff;color:var(--ink);border-radius:18px;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.hero-card h2{margin:0 0 .8rem;font-size:1.1rem}
+.hero-card ul{list-style:none;padding:0;margin:0}
+.hero-card li{padding:.55rem 0;border-bottom:1px solid #eef0f3;display:flex;justify-content:space-between;gap:1rem;font-size:.95rem}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li span{color:#6b7280}
+.hero-card li b{text-align:right}
+.hero-card .btn{width:100%;margin-top:1rem}
+.trust{background:var(--soft);border-bottom:1px solid #e5e7eb}
+.trust .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 2.2rem;padding:1rem 0;font-weight:600;font-size:.95rem;color:var(--primary)}
+.trust span::before{content:"✓";margin-right:.45rem;color:var(--accent-dark)}
+section{padding:4rem 0}
+.sec-head{max-width:640px;margin:0 auto 2.2rem;text-align:center}
+.sec-head .kicker{color:var(--accent-dark);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+h2.sec-title{font-size:clamp(1.6rem,3vw,2.2rem);margin:.3rem 0 .6rem;letter-spacing:-.015em}
+.sec-head p{color:#4b5563;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{border:1px solid #e5e7eb;border-radius:16px;padding:1.4rem;background:#fff;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:0 12px 30px rgba(17,24,39,.08);transform:translateY(-2px)}
+.card .ico{width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.4rem;margin-bottom:.9rem}
+.card h3{margin:0 0 .4rem;font-size:1.1rem}
+.card p{margin:0;color:#4b5563;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-top:1.8rem}
+.chip{background:var(--soft);color:var(--primary);border-radius:999px;padding:.4rem .9rem;font-size:.88rem;font-weight:600}
+.alt{background:#f8fafc}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.two h2{font-size:clamp(1.5rem,3vw,2rem);margin:.3rem 0 .8rem}
+.two p{color:#374151}
+.area-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem .9rem}
+.area-list li{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:.55rem .8rem;font-weight:600;font-size:.95rem}
+.contact-card{background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:1.6rem;box-shadow:0 10px 30px rgba(17,24,39,.06)}
+.contact-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.7rem 1rem}
+.contact-card dt{color:#6b7280;font-weight:600}
+.contact-card dd{margin:0;font-weight:600}
+.contact-card a{color:var(--primary)}
+.band{background:var(--primary);color:#fff;text-align:center}
+.band h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:0 0 .6rem}
+.band p{opacity:.9;margin:0 0 1.5rem}
+footer{background:#0f172a;color:#cbd5e1;padding:2.2rem 0 1.4rem;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+footer a{color:#fff}
+.preview-note{border-top:1px solid #1e293b;margin-top:1.4rem;padding-top:1rem;font-size:.82rem;color:#94a3b8;text-align:center}
+.callbar{display:none}
+@media (max-width:860px){
+ .hero-grid,.two{grid-template-columns:1fr}
  .grid{grid-template-columns:repeat(2,1fr)}
- .trust .wrap{grid-template-columns:repeat(4,1fr)}
- .nav{display:flex}
+ .nav nav a:not(.btn){display:none}
 }
-@media (min-width:960px){
- .hero .wrap{grid-template-columns:1.25fr .85fr;align-items:center;padding:88px 0 96px}
- .grid{grid-template-columns:repeat(3,1fr)}
- .about-grid{grid-template-columns:1.1fr .9fr;align-items:start}
- .contact-grid{grid-template-columns:1fr 1fr}
- .mobile-call{display:none}
- footer{padding-bottom:40px}
+@media (max-width:560px){
+ .grid{grid-template-columns:1fr}
+ .area-list{grid-template-columns:1fr}
+ .hero{padding:3rem 0}
+ section{padding:3rem 0}
+ body{padding-bottom:64px}
+ .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:20;background:var(--accent);color:var(--accent-ink);justify-content:center;align-items:center;gap:.5rem;padding:1rem;font-weight:800;text-decoration:none;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
+ .nav .btn-sm{display:none}
 }
 
+/* mobile overflow fix */
+.hero-grid>*,.two>*,.grid>*,.contact-card,.hero-card,.contact-card dl>*{min-width:0}
+.contact-card dd,.contact-card dd a,.hero-card li b,.hero-card li b a,footer a{overflow-wrap:anywhere}
+.hero-card li b{min-width:0}
+.brand>span:last-child{min-width:0}
+@media (max-width:560px){
+ .contact-card dl{grid-template-columns:minmax(0,1fr);gap:.1rem}
+ .contact-card dd{margin-bottom:.6rem}
+ .contact-card dd:last-child{margin-bottom:0}
+ .hero-card li{flex-wrap:wrap;gap:.15rem 1rem}
+ .hero-card li b{text-align:left}
+}
 
 </style>
 </head>
 <body>
-<div class="preview-bar"><div class="wrap"><span class="tag">Preview</span>Redesign preview for <strong>Sembower Mikesell, Inc.</strong> · Built by Ryan Beard (Pittsburgh, PA) — Like this look? Reply to my email to make it live.</div></div>
-<header class="site-head"><div class="wrap">
- <a class="brand" href="#top"><span class="mark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3 4 4.5 4 8.5A4 4 0 0 1 8 12c0-1.5.6-2.6 1.5-3.5C9.6 10 10 11 11 11c.5-2.5-.5-5 1-8z"/><path d="M6 14a6 6 0 0 0 12 0"/></svg></span><span>Sembower Mikesell<small>Plumbing, Heating &amp; Air Conditioning · Since 1923</small></span></a>
- <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#area">Service Area</a><a href="#contact">Contact</a></nav>
- <a class="head-call" href="tel:+14122410195"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>412-241-0195</span></a>
+<div class="preview-bar">Redesign Preview — Prepared for <b>Sembower Mikesell, Inc.</b> · Not the official website</div>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#top"><span class="logo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.2 1.5 1 2.5 2 3 0-3-.5-5.5 1-8.5z"/></svg></span><span>Sembower Mikesell, Inc.<small>Plumbing · Heating · Air Conditioning</small></span></a>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#area">Service Area</a><a href="#contact">Contact</a><a class="btn btn-primary btn-sm" href="tel:+14122410195"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 412-241-0195</a></nav>
 </div></header>
+
 <main id="top">
-<section class="hero"><div class="wrap">
- <div>
-  <p class="eyebrow">Pittsburgh, PA · Family owned &amp; run</p>
-  <h1>Pittsburgh&#x27;s source for plumbing, heating &amp; air conditioning.</h1>
-  <p class="lead">Sembower Mikesell has been servicing Pittsburgh and Western Pennsylvania for over 90 years, with master plumbers, heating experts and honest assessments of your options.</p>
-  <div class="cta-row">
-   <a class="btn btn-primary" href="tel:+14122410195"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call 412-241-0195</a>
-   <a class="btn btn-ghost" href="#services">See services</a>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="eyebrow">Serving Greater Pittsburgh since 1923</span>
+    <h1>Pittsburgh's source for plumbing, heating &amp; air conditioning.</h1>
+    <p class="lead">Sembower Mikesell Plumbing, Heating &amp; Cooling has been servicing Pittsburgh, PA and Western Pennsylvania for over 90 years. Honest assessments of your options before work begins, and emergency services when you need them.</p>
+    <div class="cta-row"><a class="btn btn-primary" href="tel:+14122410195"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call 412-241-0195</a><a class="btn btn-outline" href="#services">See services</a></div>
   </div>
- </div>
- <aside class="hero-card"><h2>The Sembower Mikesell promise</h2><ul class="facts"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Serving Greater Pittsburgh since 1923</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Phone answers 24 hours</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg><span>Registered Master Plumbers License # HP702</span></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><span>No gimmicks, fair and honest pricing</span></li></ul></aside>
-</div></section>
-<div class="trust"><div class="wrap"><div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Since 1923</span></div><div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5A5 5 0 0 1 21 19"/></svg><span>Family owned &amp; run</span></div><div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>24-hour phone service</span></div><div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17.5v.5"/></svg><span>Emergency services available</span></div></div></div>
-
-<section class="block" id="services"><div class="wrap">
- <div class="sec-head"><p class="kicker">Services</p><h2 class="sec">Residential and commercial services</h2><p>After more than 90 years in business, there is little in your home or business they haven&#x27;t seen before.</p></div>
- <div class="grid"><article class="card"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></div><h3>Plumbing</h3><p>Master plumbers to help with your plumbing problems, with an honest assessment of your options before work begins.</p></article><article class="card"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h8V5h4v4h6v6h-6v4h-4v-4H3z"/></svg></div><h3>Sewer &amp; Drain</h3><p>Drain and sewer service to keep your drains free flowing.</p></article><article class="card"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3 4 4.5 4 8.5A4 4 0 0 1 8 12c0-1.5.6-2.6 1.5-3.5C9.6 10 10 11 11 11c.5-2.5-.5-5 1-8z"/><path d="M6 14a6 6 0 0 0 12 0"/></svg></div><h3>Heating</h3><p>Heating experts to help keep you warm all winter long.</p></article><article class="card"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4 6l16 12M20 6L4 18"/><path d="M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></div><h3>Cooling</h3><p>Air conditioning service for your home or business.</p></article><article class="card"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.1-.4-.4-2.1z"/></svg></div><h3>Gas &amp; Water Lines</h3><p>Gas line and water line services.</p></article><article class="card"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/></svg></div><h3>Commercial Services</h3><p>Plumbing, heating and cooling services for businesses.</p></article></div>
+  <aside class="hero-card">
+    <h2>Call to schedule</h2>
+    <ul><li><span>Phone</span><b>412-241-0195</b></li><li><span>Address</span><b>1711 Douglass Drive<br>Pittsburgh, PA 15221</b></li><li><span>Phone service</span><b>Answers 24 hours</b></li><li><span>Emergencies</span><b>Emergency services available</b></li></ul>
+    <a class="btn btn-primary" href="tel:+14122410195"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 412-241-0195</a>
+  </aside>
 </div></section>
 
-<section class="block about" id="about"><div class="wrap about-grid">
- <div><p class="kicker">About us</p><h2 class="sec">Family owned and run since 1923</h2><p class="">Sembower Mikesell Plumbing and Heating has served Pittsburgh and its suburbs for over 90 years. Five owners have a combined over 100 years in the plumbing, heating and cooling industry, and the company has master plumbers, heating experts and carpenters on staff.</p><p class="muted">The company treats customers' homes with care, handles emergency calls like emergencies, and provides fair and honest pricing: no surprises, just honesty. They won't mislead you with a $19.99 or $39.99 gimmick just to get in your door.</p></div>
- <div class="stat-row"><div class="stat"><b>1923</b><span>Serving Greater Pittsburgh since</span></div><div class="stat"><b>5</b><span>Owners, family owned &amp; run</span></div><div class="stat"><b>HP702</b><span>Registered Master Plumbers License</span></div><div class="stat"><b>PA014750</b><span>PA Contractor License</span></div></div>
+<div class="trust"><div class="wrap"><span>Serving Greater Pittsburgh since 1923</span><span>Family owned &amp; run</span><span>Phone answers 24 hours</span><span>Registered Master Plumbers Lic. # HP702</span></div></div>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Services</div><h2 class="sec-title">Residential and commercial services</h2><p>After more than 90 years in business, there is little in your home or business they haven't seen before.</p></div>
+  <div class="grid"><div class="card"><div class="ico">🔧</div><h3>Plumbing</h3><p>Master plumbers help with plumbing problems, with an honest assessment of your options before work begins.</p></div><div class="card"><div class="ico">🚰</div><h3>Sewer &amp; Drain</h3><p>Drain and sewer service to keep your drains free flowing.</p></div><div class="card"><div class="ico">🔥</div><h3>Heating</h3><p>Heating experts to help keep you warm all winter long.</p></div><div class="card"><div class="ico">❄️</div><h3>Cooling</h3><p>Air conditioning service for your home or business.</p></div><div class="card"><div class="ico">🏠</div><h3>Gas &amp; Water Lines</h3><p>Gas line and water line services.</p></div><div class="card"><div class="ico">🏢</div><h3>Commercial Services</h3><p>Plumbing, heating and cooling services for businesses.</p></div></div>
+  
 </div></section>
 
-<section class="block" id="area"><div class="wrap">
- <div class="sec-head"><p class="kicker">Service Area</p><h2 class="sec">Serving the greater Pittsburgh area</h2><p>All of Allegheny County and parts of Westmoreland, Butler, and Washington Counties.</p></div>
- <div class="chips"><span class="chip">Pittsburgh</span><span class="chip">Allegheny County</span><span class="chip">Westmoreland County (parts)</span><span class="chip">Butler County (parts)</span><span class="chip">Washington County (parts)</span></div>
+<section id="about" class="alt"><div class="wrap two">
+  <div><div class="kicker" style="color:var(--accent-dark);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase">About</div><h2>Family owned and run</h2><p>Sembower Mikesell, Inc. is family owned and run. Five owners have a combined over 100 years in the plumbing, heating and cooling industry, and the company has master plumbers, heating experts and carpenters on staff.</p><p>The company guarantees to treat your home with care, respond quickly and handle emergency calls like emergencies, and provide fair and honest pricing: no surprises, just honesty. No $19.99 or $39.99 gimmicks.</p></div>
+  <div id="area"><div class="kicker" style="color:var(--accent-dark);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase">Service Area</div><h2>Greater Pittsburgh area</h2><p>Sembower Mikesell services the greater Pittsburgh area, including all of Allegheny County and parts of Westmoreland, Butler, and Washington Counties.</p><ul class="area-list"><li>Pittsburgh</li><li>Allegheny County</li><li>Westmoreland County (parts)</li><li>Butler County (parts)</li><li>Washington County (parts)</li></ul></div>
 </div></section>
 
-<section class="block" id="contact" style="padding-top:0"><div class="wrap contact-grid">
- <div class="contact-card"><h3>Contact Sembower Mikesell</h3><ul class="info"><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><span class="lbl">Address</span>1711 Douglass Drive<br>Pittsburgh, PA 15221</div></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div><span class="lbl">Phone</span><a href="tel:+14122410195">412-241-0195</a></div></li><li><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><span class="lbl">Hours</span>Phone answers 24 hours</div></li></ul>
-  <div class="cta-row" style="margin-top:24px"><a class="btn btn-primary" href="tel:+14122410195"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call 412-241-0195</a></div></div>
- <div class="side-card"><h3>Heat From The Heart</h3><ul><li>Doing our part to warm the homes of those in need.</li><li>Emergency services are available when you need them.</li><li>Call to schedule services.</li></ul>
-  <a class="btn btn-primary" href="tel:+14122410195"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call 412-241-0195</a></div>
+<section id="contact"><div class="wrap two">
+  <div><div class="kicker" style="color:var(--accent-dark);font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase">Contact</div><h2>Call to schedule services</h2><p>Phone answers 24 hours. Emergency services are available when you need them.</p><div class="cta-row"><a class="btn btn-primary" href="tel:+14122410195"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call 412-241-0195</a></div></div>
+  <div class="contact-card"><dl><dt>Address</dt><dd>1711 Douglass Drive<br>Pittsburgh, PA 15221</dd><dt>Phone</dt><dd><a href="tel:+14122410195">412-241-0195</a></dd><dt>Phone service</dt><dd>Answers 24 hours</dd><dt>Licenses</dt><dd>Registered Master Plumbers License # HP702<br>PA Contractor License # PA014750</dd></dl></div>
 </div></section>
+
+<section class="band"><div class="wrap"><h2>Heat From The Heart</h2><p>Doing our part to warm the homes of those in need.</p><a class="btn btn-primary" href="tel:+14122410195"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 412-241-0195</a></div></section>
 </main>
-<footer><div class="wrap">
- <div><strong>Sembower Mikesell, Inc.</strong> · 412-241-0195</div>
- <div class="note">This is an unofficial redesign concept preview created by Ryan Beard, a local Pittsburgh web designer. It is not the official website of Sembower Mikesell, Inc.. Business details shown here come from the company's current website.</div>
-</div></footer>
-<a class="mobile-call" href="tel:+14122410195"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call 412-241-0195</a>
+
+<footer><div class="wrap"><div><b style="color:#fff">Sembower Mikesell, Inc.</b><br>1711 Douglass Drive, Pittsburgh, PA 15221 · Serving Greater Pittsburgh since 1923</div><div>1711 Douglass Drive, Pittsburgh, PA 15221</div></div>
+<div class="wrap preview-note" style="display:block">Redesign Preview — Prepared for Sembower Mikesell, Inc.. This is an unofficial sample redesign created to show how a refreshed website could look. Business details are taken from Sembower Mikesell, Inc.'s current public website.</div></footer>
+<a class="callbar" href="tel:+14122410195"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Tap to Call 412-241-0195</a>
 </body>
 </html>
